@@ -1,14 +1,16 @@
 # Pixel-Plus-Hackathon
 
+> HTML project: Pixel-Plus-Hackathon
+
 ## About
 
-No description has been written yet.
+This is a HTML project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** HTML
-- **Origin:** This is an original repository.
-- **Last updated:** 2025-04-20
 
-## Files
+## Project structure
 
 - `.gitignore`
 - `coursera-clone/`
@@ -21,6 +23,14 @@ No description has been written yet.
 - `styles.css`
 - `test.html`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
